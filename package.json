@@ -1,0 +1,17 @@
+{
+  "name": "minkiele-iban",
+  "version": "0.1.0",
+  "description": "IBAN",
+  "main": "src/IBAN.js",
+  "types": "src/IBAN.d.ts",
+  "type": "module",
+  "keywords": [
+    "IBAN"
+  ],
+  "author": "Michele Montagner <michele.montagner@nttdata.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "terser": "^5.46.1",
+    "typescript": "^5.9.3"
+  }
+}
