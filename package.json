@@ -1,6 +1,6 @@
 {
   "name": "minkiele-iban",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "IBAN",
   "main": "src/IBAN.min.js",
   "types": "src/IBAN.d.ts",
@@ -8,9 +8,14 @@
   "keywords": [
     "IBAN"
   ],
+  "scripts": {
+    "build": "tsc",
+    "minify": "terser src/IBAN.js -cmo \"src/IBAN.min.js\" --source-map \"content='src/IBAN.js.map',url='IBAN.min.js.map'\""
+  },
   "author": "Michele Montagner <michele.montagner@nttdata.com>",
   "license": "MIT",
   "devDependencies": {
+    "standard-version": "^9.5.0",
     "terser": "^5.46.1",
     "typescript": "^5.9.3"
   }
