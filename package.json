@@ -2,7 +2,7 @@
   "name": "minkiele-iban",
   "version": "0.1.0",
   "description": "IBAN",
-  "main": "src/IBAN.js",
+  "main": "src/IBAN.min.js",
   "types": "src/IBAN.d.ts",
   "type": "module",
   "keywords": [
